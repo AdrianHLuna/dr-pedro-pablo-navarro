@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import { services, doctor } from "@/data";
 
@@ -12,6 +14,8 @@ export function generateStaticParams() {
 export default async function OpengraphImage(props: { params: Promise<{ slug: string }> }) {
   const { slug } = await props.params;
   const service = services.find((s) => s.slug === slug);
+  const logoData = readFileSync(join(process.cwd(), "public/brand/logo-icon.png"));
+  const logoSrc = `data:image/png;base64,${logoData.toString("base64")}`;
 
   return new ImageResponse(
     (
@@ -21,16 +25,22 @@ export default async function OpengraphImage(props: { params: Promise<{ slug: st
           height: "100%",
           display: "flex",
           flexDirection: "column",
-          justifyContent: "center",
+          justifyContent: "space-between",
           padding: "80px",
-          background: "linear-gradient(135deg, #0f766e 0%, #134e4a 100%)",
-          color: "#ffffff",
+          background: "#f5f7fa",
+          borderTop: "16px solid #0098fd",
         }}
       >
-        <div style={{ fontSize: 58, fontWeight: 700, lineHeight: 1.1 }}>{service?.name}</div>
-        <div style={{ display: "flex", fontSize: 30, marginTop: 28, opacity: 0.92 }}>
-          {`${doctor.title} ${doctor.name} · ${doctor.specialty} · ${doctor.city}`}
+        <div style={{ display: "flex", flexDirection: "column" }}>
+          <div style={{ display: "flex", fontSize: 58, fontWeight: 700, lineHeight: 1.1, color: "#011033" }}>
+            {service?.name}
+          </div>
+          <div style={{ display: "flex", fontSize: 28, marginTop: 24, color: "#4a5568" }}>
+            {`${doctor.title} ${doctor.name} · ${doctor.specialty} · ${doctor.city}`}
+          </div>
         </div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={logoSrc} width={100} height={100} alt="" />
       </div>
     ),
     size

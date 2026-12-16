@@ -51,7 +51,7 @@ export default function ServiceShowcase({ services, featuredId }: ServiceShowcas
       </ul>
 
       <div key={active.id} className="animate-panel-in">
-        <CardImageHeader src={active.image} alt={active.name} aspect="16/10" />
+        <CardImageHeader src={active.image} alt={active.name} aspect="16/10" sizes="(max-width: 768px) 100vw, 55vw" />
         <div className="p-6">
           <h3 className="font-heading text-xl font-semibold text-ink">{active.name}</h3>
           <p className="mt-2 text-sm text-muted-foreground">{active.description}</p>

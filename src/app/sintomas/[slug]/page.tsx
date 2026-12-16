@@ -58,8 +58,14 @@ export default async function SymptomPage(props: PageProps<"/sintomas/[slug]">) 
       />
 
       <div className="mx-auto max-w-6xl px-4 pb-20">
-        <div className="mb-8 aspect-[21/9] w-full">
-          <CardImageHeader src={symptom.image} alt={symptom.name} aspect="16/10" />
+        <div className="mb-8 w-full">
+          <CardImageHeader
+            src={symptom.image}
+            alt={symptom.name}
+            aspect="21/9"
+            sizes="(max-width: 1152px) 100vw, 1120px"
+            preload
+          />
         </div>
 
         <div className="grid gap-10 lg:grid-cols-[1fr_1.6fr]">

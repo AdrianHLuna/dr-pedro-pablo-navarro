@@ -40,7 +40,7 @@ export default function ServiciosPage() {
               <p className="mt-1 text-sm text-muted-foreground">{service.description}</p>
             </div>
             <div className="h-20 w-32 shrink-0 overflow-hidden sm:order-last">
-              <CardImageHeader src={service.image} alt={service.name} aspect="4/3" />
+              <CardImageHeader src={service.image} alt={service.name} aspect="16/10" sizes="128px" />
             </div>
           </Link>
         ))}

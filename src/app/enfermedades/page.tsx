@@ -42,7 +42,7 @@ export default function EnfermedadesPage() {
                 className="flex items-center gap-5 py-5 transition-colors hover:bg-muted/60"
               >
                 <div className="h-20 w-32 shrink-0 overflow-hidden">
-                  <CardImageHeader src={disease.image} alt={disease.name} aspect="4/3" />
+                  <CardImageHeader src={disease.image} alt={disease.name} aspect="16/10" sizes="128px" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <h3 className="font-semibold text-ink">{disease.name}</h3>

@@ -137,6 +137,7 @@ export function generateDiseaseSchemas(disease: MedicalCondition) {
     name: disease.name,
     alternateName: [disease.technicalName, ...(disease.colloquialNames ?? [])].filter(Boolean),
     description: disease.description,
+    ...(disease.image ? { image: `${baseUrl}${disease.image}` } : {}),
     signOrSymptom: [
       ...disease.symptoms.map((s) => ({ "@type": "MedicalSignOrSymptom", name: s })),
       ...refSymptoms(disease.relatedSymptoms),
@@ -185,6 +186,7 @@ export function generateServiceSchemas(service: MedicalService) {
     "@id": IDS.procedure(service.slug),
     name: service.name,
     description: service.longDescription,
+    ...(service.image ? { image: `${baseUrl}${service.image}` } : {}),
     procedureType: service.type === "ambulatorio" ? "NoninvasiveProcedure" : "SurgicalProcedure",
     howPerformed: service.description,
     preparation: service.anesthesiaType ? `Tipo de anestesia: ${service.anesthesiaType}` : undefined,
@@ -229,6 +231,7 @@ export function generateSymptomSchemas(symptom: Symptom) {
     name: symptom.name,
     alternateName: symptom.colloquialNames ?? [],
     description: symptom.description,
+    ...(symptom.image ? { image: `${baseUrl}${symptom.image}` } : {}),
     possibleCause: refConditions(symptom.relatedConditions),
   };
 

@@ -167,7 +167,7 @@ export default function Home() {
           <div className="mt-8 flex gap-5 overflow-x-auto pb-4 [scrollbar-width:thin] snap-x snap-mandatory">
             {homeDiseases.map((disease) => (
               <article key={disease.id} className="card-tech w-[320px] shrink-0 snap-start overflow-hidden">
-                <CardImageHeader src={disease.image} alt={disease.name} aspect="16/10" />
+                <CardImageHeader src={disease.image} alt={disease.name} aspect="16/10" sizes="320px" />
                 <div className="p-5">
                   <h3 className="font-semibold text-ink">{disease.name}</h3>
                   <p className="mt-2 text-sm text-muted-foreground">{disease.description.slice(0, 110)}…</p>
@@ -218,7 +218,7 @@ export default function Home() {
                 className="flex items-center gap-5 py-4 transition-colors hover:bg-background"
               >
                 <div className="h-20 w-28 shrink-0 overflow-hidden">
-                  <CardImageHeader src={symptom.image} alt={symptom.name} aspect="4/3" />
+                  <CardImageHeader src={symptom.image} alt={symptom.name} aspect="4/3" sizes="112px" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <p className="font-semibold text-ink">{symptom.name}</p>

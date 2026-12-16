@@ -7,14 +7,17 @@ import { Stethoscope } from "lucide-react";
 interface CardImageHeaderProps {
   src?: string;
   alt: string;
-  /** AISO v3.1 §2 — aspect-video, aspect-[16/10] o aspect-[4/3]. Default: aspect-video. */
-  aspect?: "video" | "16/10" | "4/3";
+  /** AISO v3.1 §2 — aspect-video, aspect-[16/10], aspect-[4/3] o banner 21/9. Default: aspect-video. */
+  aspect?: "video" | "16/10" | "4/3" | "21/9";
+  sizes?: string;
+  preload?: boolean;
 }
 
 const aspectClass: Record<NonNullable<CardImageHeaderProps["aspect"]>, string> = {
   video: "aspect-video",
   "16/10": "aspect-[16/10]",
   "4/3": "aspect-[4/3]",
+  "21/9": "aspect-[16/10] sm:aspect-[21/9]",
 };
 
 /**
@@ -23,7 +26,13 @@ const aspectClass: Record<NonNullable<CardImageHeaderProps["aspect"]>, string> =
  * del "SaaS-card kit") — borde recto, fondo sólido y una regla superior de
  * acento, consistente con el lenguaje de ficha técnica de este sitio.
  */
-export default function CardImageHeader({ src, alt, aspect = "video" }: CardImageHeaderProps) {
+export default function CardImageHeader({
+  src,
+  alt,
+  aspect = "video",
+  sizes = "(max-width: 768px) 100vw, 33vw",
+  preload = false,
+}: CardImageHeaderProps) {
   const [failed, setFailed] = useState(!src);
 
   if (failed) {
@@ -43,7 +52,8 @@ export default function CardImageHeader({ src, alt, aspect = "video" }: CardImag
         alt={alt}
         fill
         className="object-cover"
-        sizes="(max-width: 768px) 100vw, 33vw"
+        sizes={sizes}
+        preload={preload}
         onError={() => setFailed(true)}
       />
     </div>

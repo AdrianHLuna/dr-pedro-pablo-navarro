@@ -826,4 +826,259 @@ export const diseases: MedicalCondition[] = [
       keywords: ["tendinitis de hombro", "manguito rotador", "dolor de hombro", "ortopedista Tuxtla Gutiérrez"],
     },
   },
+  {
+    id: "d-fractura-muneca",
+    slug: "fractura-muneca",
+    name: "Fractura de Muñeca (Radio Distal)",
+    technicalName: "Fractura de extremo distal del radio",
+    colloquialNames: ["Muñeca rota", "Fractura de Colles", "Fractura de radio"],
+    description:
+      "La fractura de muñeca suele afectar el extremo distal del radio y ocurre con frecuencia al caer y apoyar la mano extendida para protegerse. Es una de las fracturas más comunes tanto en personas activas tras caídas deportivas como en adultos mayores con fragilidad ósea. Una valoración ortopédica oportuna con radiografías define si basta con inmovilización o si conviene estabilizar el hueso con cirugía para evitar rigidez y deformidad permanente.",
+    symptoms: [
+      "Dolor inmediato e intenso en la muñeca tras una caída",
+      "Inflamación rápida y hematoma alrededor de la articulación",
+      "Deformidad visible en la muñeca o pérdida del contorno normal",
+      "Dificultad o imposibilidad para mover la mano y los dedos",
+      "Sensibilidad marcada al palpar el extremo del antebrazo",
+    ],
+    causes: [
+      "Caída con apoyo sobre la mano extendida",
+      "Impactos directos durante actividades deportivas o ciclismo",
+      "Accidentes de tránsito o caídas desde altura",
+      "Debilidad ósea asociada a osteoporosis en adultos mayores",
+    ],
+    riskFactors: [
+      "Osteoporosis o baja densidad ósea",
+      "Práctica de deportes con riesgo de caídas (patinaje, fútbol, ciclismo)",
+      "Superficies resbalosas y caídas domésticas",
+      "Edad mayor a 50 años",
+    ],
+    complications: [
+      "Rigidez persistente de la muñeca o los dedos si no se rehabilita adecuadamente",
+      "Consolidación en mala posición con limitación funcional",
+      "Artrosis postraumática cuando la fractura involucra la superficie articular",
+      "Compresión secundaria del nervio mediano (síndrome del túnel carpiano)",
+    ],
+    treatments: [
+      "Reducción cerrada e inmovilización con yeso o férula en fracturas estables y bien alineadas",
+      "Osteosíntesis con placa y tornillos en fracturas desplazadas, inestables o intraarticulares",
+      "Rehabilitación temprana de dedos y muñeca para recuperar fuerza y movilidad",
+    ],
+    faqs: [
+      {
+        question: "¿Toda fractura de muñeca necesita cirugía?",
+        answer:
+          "No. Las fracturas sin desplazamiento o que mantienen buena alineación tras una reducción cerrada suelen tratarse con inmovilización y seguimiento radiográfico; la cirugía se reserva para fracturas desplazadas, inestables o que afectan la articulación.",
+      },
+      {
+        question: "¿Cuánto tiempo tarda en sanar una fractura de muñeca?",
+        answer:
+          "La consolidación inicial suele tomar alrededor de 6 semanas, aunque la recuperación completa de la fuerza y el rango de movimiento puede llevar entre 2 y 4 meses según la complejidad de la fractura y la rehabilitación.",
+      },
+      {
+        question: "¿Cómo sé si mi muñeca está fracturada o solo es un esguince?",
+        answer:
+          "El dolor intenso tras una caída con apoyo de la mano, la inflamación rápida o cualquier deformidad ameritan una radiografía: muchas fracturas de radio distal no muestran deformidad evidente al principio y solo se confirman por imagen.",
+      },
+    ],
+    relatedServices: ["sv-osteosintesis-fracturas"],
+    relatedSymptoms: ["sy-dolor-post-actividad-fisica", "sy-rigidez-articular"],
+    lastReviewed: "2026-12-18",
+    image: "/images/diseases/fractura-muneca.jpg",
+    seo: {
+      title: "Fractura de Muñeca (Radio Distal): Tratamiento",
+      description: "Fractura de muñeca (radio distal): síntomas, urgencias y tratamiento con yeso u osteosíntesis con el Dr. Pedro Pablo Navarro en Tuxtla Gutiérrez.",
+      keywords: ["fractura de muñeca", "fractura de radio distal", "traumatólogo Tuxtla Gutiérrez", "muñeca rota"],
+    },
+  },
+  {
+    id: "d-fractura-tobillo",
+    slug: "fractura-tobillo",
+    name: "Fractura de Tobillo",
+    technicalName: "Fractura maleolar de tobillo",
+    colloquialNames: ["Tobillo roto", "Fractura de maléolo"],
+    description:
+      "La fractura de tobillo consiste en la rotura de uno o más huesos que forman la articulación del tobillo (extremo inferior de la tibia y el peroné), con frecuencia acompañada de lesión ligamentaria tras una torcedura severa, caída o accidente deportivo. Restaurar con precisión la congruencia articular es fundamental para recuperar la marcha sin dolor y prevenir desgaste prematuro del tobillo.",
+    symptoms: [
+      "Dolor agudo e inmediato tras una torcedura o golpe",
+      "Imposibilidad para apoyar el pie y dar pasos",
+      "Inflamación importante y moretón extenso alrededor del tobillo",
+      "Deformidad o inestabilidad evidente de la articulación",
+      "Dolor localizado al presionar sobre los huesos laterales del tobillo",
+    ],
+    causes: [
+      "Torceduras forzadas del tobillo al caminar, correr o bajar escalones",
+      "Caídas con apoyo irregular del pie",
+      "Lesiones deportivas de impacto o contacto",
+      "Accidentes de motocicleta o automovilísticos",
+    ],
+    riskFactors: [
+      "Deportes con saltos y cambios bruscos de dirección",
+      "Calzado inestable o superficies irregulares",
+      "Antecedente de esguinces repetidos con inestabilidad previa",
+      "Fragilidad ósea en adultos mayores",
+    ],
+    complications: [
+      "Artrosis postraumática del tobillo si la articulación queda mal alineada",
+      "Rigidez articular o inflamación residual prolongada",
+      "Inestabilidad crónica para caminar en terreno irregular",
+    ],
+    treatments: [
+      "Inmovilización con bota ortopédica o yeso en fracturas estables sin desplazamiento",
+      "Osteosíntesis de fracturas con placas y tornillos en fracturas desplazadas o inestables",
+      "Fisioterapia progresiva para recuperar movilidad, equilibrio y apoyo seguro",
+    ],
+    faqs: [
+      {
+        question: "¿Cómo diferencio una fractura de tobillo de un esguince grave?",
+        answer:
+          "Ambos producen dolor e inflamación inmediata, por lo que no se distinguen solo a simple vista. La incapacidad para apoyar el pie o el dolor directo sobre el hueso obligan a tomar radiografías para confirmar o descartar fractura.",
+      },
+      {
+        question: "¿Cuándo podré volver a caminar después de una fractura de tobillo?",
+        answer:
+          "Depende del tipo de fractura y de si requirió fijación quirúrgica: generalmente se inicia un periodo sin apoyo de 4 a 6 semanas, seguido de carga progresiva guiada por controles radiográficos y rehabilitación.",
+      },
+      {
+        question: "¿Qué pasa si no se opera una fractura de tobillo desplazada?",
+        answer:
+          "Si la articulación consolida desalineada, incluso unos milímetros de desplazamiento alteran la distribución de carga y aumentan considerablemente el riesgo de dolor crónico y desgaste temprano del cartílago.",
+      },
+    ],
+    relatedServices: ["sv-osteosintesis-fracturas"],
+    relatedSymptoms: ["sy-dificultad-caminar-escaleras", "sy-dolor-post-actividad-fisica"],
+    lastReviewed: "2026-12-18",
+    image: "/images/diseases/fractura-tobillo.jpg",
+    seo: {
+      title: "Fractura de Tobillo: Síntomas y Tratamiento",
+      description: "Fractura de tobillo: cómo distinguirla de un esguince, síntomas y opciones de tratamiento con el Dr. Pedro Pablo Navarro en Tuxtla Gutiérrez.",
+      keywords: ["fractura de tobillo", "tobillo roto", "osteosíntesis de tobillo", "traumatólogo Chiapas"],
+    },
+  },
+  {
+    id: "d-fractura-clavicula-hombro",
+    slug: "fractura-clavicula-hombro",
+    name: "Fractura de Clavícula y Hombro",
+    technicalName: "Fractura de clavícula y húmero proximal",
+    colloquialNames: ["Clavícula rota", "Hombro fracturado"],
+    description:
+      "Las fracturas de clavícula y del extremo superior del hombro (húmero proximal) suelen producirse por caídas directas sobre el hombro, accidentes en bicicleta o motocicleta, o golpes deportivos. Muchas fracturas poco desplazadas consolidan bien con inmovilización, mientras que los desplazamientos importantes, el acortamiento marcado o las fracturas articulares del hombro se benefician de fijación quirúrgica para recuperar la fuerza y el movimiento del brazo.",
+    symptoms: [
+      "Dolor agudo sobre la clavícula o el hombro que empeora al mover el brazo",
+      "Prominencia, escalón o deformidad visible bajo la piel",
+      "Inflamación y hematoma que puede descender hacia el brazo o el tórax",
+      "Incapacidad para levantar el brazo afectado",
+      "Sensación de chasquido o movimiento anormal del hueso al intentar mover el hombro",
+    ],
+    causes: [
+      "Caídas directas sobre el costado del hombro",
+      "Accidentes de ciclismo, motocicleta o deportes de contacto",
+      "Caídas domésticas sobre el brazo extendido en adultos mayores",
+    ],
+    riskFactors: [
+      "Práctica de deportes de contacto o ciclismo",
+      "Osteoporosis (especialmente en fracturas de húmero proximal)",
+      "Actividades laborales con riesgo de caídas",
+    ],
+    complications: [
+      "Falta de consolidación ósea (pseudoartrosis) en fracturas muy desplazadas",
+      "Rigidez del hombro por inmovilización prolongada sin rehabilitación",
+      "Molestia persistente al cargar peso o usar tirantes por consolidación con deformidad",
+    ],
+    treatments: [
+      "Inmovilización con cabestrillo y control radiográfico en fracturas alineadas",
+      "Osteosíntesis con placa anatómica y tornillos en fracturas desplazadas, acortadas o con riesgo sobre la piel",
+      "Programa de fisioterapia escalonada para prevenir rigidez del hombro",
+    ],
+    faqs: [
+      {
+        question: "¿Cuándo se opera una fractura de clavícula?",
+        answer:
+          "Se considera cirugía cuando el desplazamiento o acortamiento es importante, existen varios fragmentos, hay riesgo de lesión en la piel o se trata de pacientes activos que requieren restaurar la anatomía exacta del hombro.",
+      },
+      {
+        question: "¿Cuánto tiempo se usa el cabestrillo en una fractura de clavícula u hombro?",
+        answer:
+          "Por lo general entre 3 y 6 semanas según la evolución clínica y las radiografías de control, iniciando movimientos pendulares suaves del hombro en cuanto el especialista lo autoriza para evitar rigidez.",
+      },
+      {
+        question: "¿Una fractura de clavícula mal pegada puede afectar el movimiento del brazo?",
+        answer:
+          "Un ligero abultamiento cosmético suele ser bien tolerado, pero un acortamiento o angulación importante puede provocar fatiga, debilidad y limitación al elevar el brazo, por lo que conviene evaluar desde el inicio si requiere fijación.",
+      },
+    ],
+    relatedServices: ["sv-osteosintesis-fracturas"],
+    relatedSymptoms: ["sy-dolor-post-actividad-fisica", "sy-rigidez-articular"],
+    lastReviewed: "2026-12-18",
+    image: "/images/diseases/fractura-clavicula-hombro.jpg",
+    seo: {
+      title: "Fractura de Clavícula y Hombro: Tratamiento",
+      description: "Fractura de clavícula y hombro: causas, señales de alarma y cuándo requiere cirugía con el Dr. Pedro Pablo Navarro en Tuxtla Gutiérrez, Chiapas.",
+      keywords: ["fractura de clavícula", "fractura de hombro", "húmero proximal", "traumatólogo Tuxtla Gutiérrez"],
+    },
+  },
+  {
+    id: "d-fractura-femur-tibia",
+    slug: "fractura-femur-tibia",
+    name: "Fractura de Fémur y Tibia",
+    technicalName: "Fractura diafisaria o articular de fémur y tibia",
+    colloquialNames: ["Pierna rota", "Fractura de espinilla", "Fractura de muslo"],
+    description:
+      "Las fracturas de fémur y tibia comprometen los huesos largos que soportan todo el peso del cuerpo al caminar. Suelen deberse a traumatismos de alta energía (accidentes viales, caídas de altura o impactos deportivos fuertes) o a caídas de menor energía en hueso debilitado. Por su impacto en la movilidad, la gran mayoría requiere estabilización quirúrgica oportuna mediante osteosíntesis para restaurar la longitud y alineación de la pierna y permitir movilización temprana.",
+    symptoms: [
+      "Dolor intenso en el muslo o la pierna inmediatamente después del traumatismo",
+      "Imposibilidad absoluta para apoyar la pierna o ponerse de pie",
+      "Deformidad, angulación o acortamiento visible de la extremidad",
+      "Inflamación marcada y aumento de volumen rápido en la zona afectada",
+      "En fracturas expuestas, herida abierta sobre el sitio de la fractura (urgencia inmediata)",
+    ],
+    causes: [
+      "Accidentes de motocicleta o automovilísticos",
+      "Caídas desde altura o atropellamientos",
+      "Impactos directos de alta energía en deportes",
+      "Caídas de baja energía en pacientes con osteoporosis o prótesis previas",
+    ],
+    riskFactors: [
+      "Conducción en motocicleta o actividades de alto impacto",
+      "Osteoporosis o fragilidad ósea",
+      "Trabajos en altura sin equipo de protección adecuado",
+    ],
+    complications: [
+      "Síndrome compartimental o lesión vascular/nerviosa en traumatismos graves",
+      "Infección ósea, especialmente en fracturas expuestas si se retrasa la atención",
+      "Retardo de consolidación o consolidación con desalineación de la pierna",
+      "Complicaciones por reposo prolongado si no se estabiliza oportunamente",
+    ],
+    treatments: [
+      "Estabilización quirúrgica con clavo intramedular o placas y tornillos (osteosíntesis de fracturas)",
+      "Manejo de urgencia y limpieza quirúrgica inmediata en caso de fractura expuesta",
+      "Rehabilitación temprana y programa de apoyo progresivo según control radiográfico",
+    ],
+    faqs: [
+      {
+        question: "¿Por qué la mayoría de las fracturas de fémur y tibia se operan?",
+        answer:
+          "Porque son huesos de carga sometidos a fuerzas musculares muy intensas: la fijación interna con clavo intramedular o placa mantiene la alineación exacta, controla el dolor y permite iniciar la rehabilitación mucho antes que una inmovilización prolongada.",
+      },
+      {
+        question: "¿Qué debo hacer si sospecho una fractura de pierna tras un accidente?",
+        answer:
+          "No intentar apoyar la pierna ni alinear el hueso por cuenta propia; inmovilizar la extremidad en la posición en que se encuentra y acudir de inmediato a urgencias, especialmente si hay herida abierta, palidez o adormecimiento del pie.",
+      },
+      {
+        question: "¿Cuánto tiempo toma volver a caminar con normalidad?",
+        answer:
+          "La movilización asistida suele empezar en los primeros días tras la cirugía, con carga parcial progresiva según el patrón de la fractura; la consolidación ósea sólida suele lograrse entre 3 y 6 meses con seguimiento radiográfico.",
+      },
+    ],
+    relatedServices: ["sv-osteosintesis-fracturas"],
+    relatedSymptoms: ["sy-dificultad-caminar-escaleras", "sy-dolor-rodilla"],
+    lastReviewed: "2026-12-18",
+    image: "/images/diseases/fractura-femur-tibia.jpg",
+    seo: {
+      title: "Fractura de Fémur y Tibia: Tratamiento Quirúrgico",
+      description: "Fractura de fémur y tibia: atención traumatológica oportuna y fijación con osteosíntesis con el Dr. Pedro Pablo Navarro en Tuxtla Gutiérrez.",
+      keywords: ["fractura de fémur", "fractura de tibia", "pierna rota", "osteosíntesis Tuxtla Gutiérrez"],
+    },
+  },
 ];

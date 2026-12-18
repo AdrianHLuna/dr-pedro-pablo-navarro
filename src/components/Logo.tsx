@@ -21,14 +21,17 @@ export default function Logo({ iconSize = 44, variant = "default" }: LogoProps) 
         className={`flex shrink-0 items-center justify-center rounded-full ${variant === "inverted" ? "bg-background p-1" : ""}`}
         style={{ width: iconSize, height: iconSize }}
       >
-        <Image src="/brand/logo-icon.png" alt="" width={iconSize} height={iconSize} className="h-full w-full object-contain" priority />
+        <Image src="/brand/logo-icon.png" alt="" width={iconSize} height={iconSize} className="h-full w-full object-contain" preload />
       </span>
       <span className="flex min-w-0 flex-col leading-tight">
         <span className={`truncate font-heading text-base font-semibold sm:text-lg ${variant === "inverted" ? "text-ink-foreground" : "text-ink"}`}>
           {doctor.title} {doctor.name}
         </span>
-        <span className={`truncate text-xs font-medium ${variant === "inverted" ? "text-primary" : "text-primary"}`}>
+        <span className="truncate text-xs font-medium text-primary">
           {doctor.subspecialty}
+        </span>
+        <span className={`truncate text-[11px] font-medium ${variant === "inverted" ? "text-ink-foreground/80" : "text-muted-foreground"}`}>
+          Traumatología y Ortopedia
         </span>
       </span>
     </span>

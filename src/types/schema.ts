@@ -22,6 +22,7 @@ const ExperienceItemSchema = z.object({
 const CertificationSchema = z.object({
   name: z.string(),
   institution: z.string(),
+  acronym: z.string().optional(),
   logo: z.string().optional(),
   year: z.string().optional(),
 });
@@ -29,6 +30,7 @@ const CertificationSchema = z.object({
 const EducationSchema = z.object({
   degree: z.string(),
   institution: z.string(),
+  acronym: z.string().optional(),
   logo: z.string().optional(),
   // Opcional: el intake real del doctor no siempre incluye el año de egreso.
   year: z.string().optional(),
@@ -106,6 +108,7 @@ export const DoctorProfileSchema = z.object({
   certifications: z.array(CertificationSchema),
   education: z.array(EducationSchema),
   testimonials: z.array(TestimonialSchema).optional(),
+  googleRating: z.object({ value: z.number().min(1).max(5), count: z.number().int().positive() }).optional(),
   videos: z.array(VideoSchema).optional(),
   sameAs: z.array(z.string().url()).optional(),
   ga4Id: z.string().optional(),

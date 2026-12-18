@@ -78,7 +78,7 @@ export const symptoms: Symptom[] = [
           "No necesariamente — depende de la causa. Muchas veces se recomienda modificar el tipo de actividad (menor impacto) en vez de suspenderla por completo, bajo guía del especialista.",
       },
     ],
-    relatedConditions: ["d-gonartrosis", "d-lesiones-deportivas"],
+    relatedConditions: ["d-gonartrosis", "d-lesiones-deportivas", "d-fractura-femur-tibia"],
     lastReviewed: "2026-12-15",
     image: "/images/symptoms/dolor-rodilla.jpg",
     seo: {
@@ -323,7 +323,15 @@ export const symptoms: Symptom[] = [
           "Sí, el estiramiento suave y regular, junto con mantenerse en movimiento, suele mejorar la rigidez articular de origen artrósico o mecánico; evitar el sedentarismo prolongado también ayuda.",
       },
     ],
-    relatedConditions: ["d-lumbalgia", "d-gonartrosis", "d-coxartrosis", "d-escoliosis", "d-tendinitis-hombro"],
+    relatedConditions: [
+      "d-lumbalgia",
+      "d-gonartrosis",
+      "d-coxartrosis",
+      "d-escoliosis",
+      "d-tendinitis-hombro",
+      "d-fractura-muneca",
+      "d-fractura-clavicula-hombro",
+    ],
     lastReviewed: "2026-12-15",
     image: "/images/symptoms/rigidez-articular.jpg",
     seo: {
@@ -443,7 +451,14 @@ export const symptoms: Symptom[] = [
           "No necesariamente — un bastón o andadera bien indicados pueden mejorar la seguridad y la independencia mientras se define y trata la causa de fondo, sin que eso signifique que la condición no tenga solución.",
       },
     ],
-    relatedConditions: ["d-fractura-cadera", "d-gonartrosis", "d-coxartrosis", "d-estenosis-canal-lumbar"],
+    relatedConditions: [
+      "d-fractura-cadera",
+      "d-gonartrosis",
+      "d-coxartrosis",
+      "d-estenosis-canal-lumbar",
+      "d-fractura-tobillo",
+      "d-fractura-femur-tibia",
+    ],
     lastReviewed: "2026-12-15",
     image: "/images/symptoms/dificultad-caminar-escaleras.jpg",
     seo: {
@@ -483,7 +498,13 @@ export const symptoms: Symptom[] = [
           "No siempre es necesario suspenderlo por completo; muchas veces basta con ajustar la intensidad o la técnica mientras se evalúa la causa, salvo que haya señales de alarma como inestabilidad o inflamación importante.",
       },
     ],
-    relatedConditions: ["d-lesiones-deportivas", "d-tendinitis-hombro"],
+    relatedConditions: [
+      "d-lesiones-deportivas",
+      "d-tendinitis-hombro",
+      "d-fractura-muneca",
+      "d-fractura-tobillo",
+      "d-fractura-clavicula-hombro",
+    ],
     lastReviewed: "2026-12-15",
     image: "/images/symptoms/dolor-post-actividad-fisica.jpg",
     seo: {

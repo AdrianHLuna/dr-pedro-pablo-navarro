@@ -85,6 +85,34 @@ export function baseGraph() {
         recognizedBy: { "@type": "CollegeOrUniversity", name: e.institution },
       })),
       sameAs: doctor.sameAs || [],
+      ...(doctor.googleRating
+        ? {
+            aggregateRating: {
+              "@type": "AggregateRating",
+              ratingValue: doctor.googleRating.value,
+              reviewCount: doctor.googleRating.count,
+              bestRating: 5,
+              worstRating: 1,
+            },
+          }
+        : {}),
+      ...(doctor.testimonials && doctor.testimonials.length > 0
+        ? {
+            review: doctor.testimonials.map((t) => ({
+              "@type": "Review",
+              author: { "@type": "Person", name: t.patientName },
+              datePublished: t.date,
+              reviewBody: t.text,
+              reviewRating: {
+                "@type": "Rating",
+                ratingValue: t.rating,
+                bestRating: 5,
+                worstRating: 1,
+              },
+              url: t.sourceUrl,
+            })),
+          }
+        : {}),
       parentOrganization: { "@id": IDS.organization },
     },
     {

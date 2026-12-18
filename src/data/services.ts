@@ -266,7 +266,13 @@ export const services: MedicalService[] = [
           "Depende del tipo de fractura y la fijación utilizada: algunas permiten apoyo parcial casi inmediato, mientras que otras requieren varias semanas sin carga completa, siempre según lo indique el cirujano con base en el control radiográfico.",
       },
     ],
-    relatedConditions: ["d-fractura-cadera"],
+    relatedConditions: [
+      "d-fractura-cadera",
+      "d-fractura-muneca",
+      "d-fractura-tobillo",
+      "d-fractura-clavicula-hombro",
+      "d-fractura-femur-tibia",
+    ],
     lastReviewed: "2026-12-15",
     image: "/images/services/osteosintesis-fracturas.jpg",
     seo: {

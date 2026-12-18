@@ -7,11 +7,23 @@ import CardImageHeader from "@/components/CardImageHeader";
 import ServiceShowcase from "@/components/ServiceShowcase";
 import SpineAxisMotif from "@/components/SpineAxisMotif";
 import DoctorPhoto from "@/components/DoctorPhoto";
-import { Banknote, CreditCard, ShieldCheck, Phone, MessageCircle } from "lucide-react";
+import InstitutionBadge from "@/components/InstitutionBadge";
+import TestimonialsSection from "@/components/TestimonialsSection";
+import { Banknote, CreditCard, ShieldCheck, Phone, MessageCircle, AlertTriangle } from "lucide-react";
 
 const diseaseById = new Map(diseases.map((d) => [d.id, d]));
 const homeDiseaseIds = ["d-hernia-disco", "d-estenosis-canal-lumbar", "d-escoliosis", "d-gonartrosis", "d-coxartrosis", "d-lesiones-deportivas"];
 const homeDiseases = homeDiseaseIds.map((id) => diseaseById.get(id)!).filter(Boolean);
+
+const homeFractureIds = [
+  "d-fractura-cadera",
+  "d-fractura-vertebral-osteoporosis",
+  "d-fractura-muneca",
+  "d-fractura-tobillo",
+  "d-fractura-clavicula-hombro",
+  "d-fractura-femur-tibia",
+];
+const homeFractures = homeFractureIds.map((id) => diseaseById.get(id)!).filter(Boolean);
 
 const serviceById = new Map(services.map((s) => [s.id, s]));
 const homeServiceIds = ["sv-cirugia-columna-minima-invasiva", "sv-vertebroplastia", "sv-artrodesis-vertebral", "sv-protesis-rodilla", "sv-protesis-cadera", "sv-artroscopia-rodilla"];
@@ -127,24 +139,39 @@ export default function Home() {
             <div>
               <h3 className="font-heading text-lg font-semibold text-ink">Certificaciones y formación</h3>
               <div className="mt-5 divide-y divide-border">
-                {[...doctor.education.map((e) => ({ name: e.degree, institution: e.institution })), ...doctor.certifications.map((c) => ({ name: c.name, institution: c.institution }))].map(
-                  (item, i) => (
+                {[
+                  ...doctor.education.map((e) => ({
+                    name: e.degree,
+                    institution: e.institution,
+                    acronym: e.acronym,
+                    logo: e.logo,
+                  })),
+                  ...doctor.certifications.map((c) => ({
+                    name: c.name,
+                    institution: c.institution,
+                    acronym: c.acronym,
+                    logo: c.logo,
+                  })),
+                ].map((item, i) => {
+                  const acronym =
+                    item.acronym ??
+                    item.institution
+                      .split(" ")
+                      .filter((w) => w.length > 2)
+                      .slice(0, 3)
+                      .map((w) => w[0])
+                      .join("")
+                      .toUpperCase();
+
+                  return (
                     <div key={i} className="flex flex-wrap items-center gap-x-4 gap-y-1 py-4">
-                      <span className="shrink-0 text-xs font-bold text-primary">
-                        {item.institution
-                          .split(" ")
-                          .filter((w) => w.length > 2)
-                          .slice(0, 3)
-                          .map((w) => w[0])
-                          .join("")
-                          .toUpperCase()}
-                      </span>
+                      <InstitutionBadge acronym={acronym} institution={item.institution} logo={item.logo} />
                       <p className="text-sm font-semibold text-ink">{item.name}</p>
                       <span aria-hidden="true" className="hidden h-px flex-1 border-t border-dashed border-border sm:block" />
                       <p className="shrink-0 text-xs text-muted-foreground">{item.institution}</p>
                     </div>
-                  )
-                )}
+                  );
+                })}
               </div>
             </div>
           </div>
@@ -181,8 +208,76 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Fracturas y traumatología: apartado dedicado con las 6 fracturas
+          frecuentes, acceso directo a osteosíntesis/vertebroplastia y línea
+          real de urgencias (nunca WhatsApp para urgencias). */}
+      <section id="fracturas" aria-labelledby="fractures-heading" className="py-16">
+        <div className="mx-auto max-w-6xl px-4">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p className="text-xs font-bold tracking-wide text-primary uppercase">Traumatología y urgencias</p>
+              <h2 id="fractures-heading" className="font-heading mt-1 text-2xl font-bold text-ink sm:text-3xl">
+                Atención de fracturas
+              </h2>
+            </div>
+            <Link href="/enfermedades#fracturas" className="shrink-0 text-sm font-medium text-primary hover:underline">
+              Ver apartado de fracturas
+            </Link>
+          </div>
+
+          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {homeFractures.map((fracture) => (
+              <article key={fracture.id} className="card-tech overflow-hidden">
+                <CardImageHeader
+                  src={fracture.image}
+                  alt={fracture.name}
+                  aspect="16/10"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                />
+                <div className="p-5">
+                  <h3 className="font-semibold text-ink">{fracture.name}</h3>
+                  <p className="mt-2 text-sm text-muted-foreground">{fracture.description.slice(0, 115)}…</p>
+                  <Link href={`/enfermedades/${fracture.slug}`} className="mt-4 inline-block text-sm font-semibold text-primary hover:underline">
+                    Ver guía médica
+                  </Link>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <div className="mt-8 grid gap-4 border border-border bg-muted/40 p-5 md:grid-cols-[1fr_auto] md:items-center">
+            <div className="flex items-start gap-3">
+              <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-accent" aria-hidden="true" />
+              <div className="text-sm">
+                <p className="font-semibold text-ink">Manejo conservador y quirúrgico oportuno</p>
+                <p className="mt-1 text-muted-foreground">
+                  Estabilización con{" "}
+                  <Link href="/servicios/osteosintesis-fracturas" className="font-medium text-primary hover:underline">
+                    osteosíntesis de fracturas
+                  </Link>{" "}
+                  y{" "}
+                  <Link href="/servicios/vertebroplastia" className="font-medium text-primary hover:underline">
+                    vertebroplastia
+                  </Link>{" "}
+                  según el tipo de lesión. Ante una caída o traumatismo agudo, acude a valoración inmediata.
+                </p>
+              </div>
+            </div>
+            {doctor.emergencyPhone && (
+              <a
+                href={`tel:${doctor.emergencyPhone}`}
+                className="inline-flex items-center justify-center gap-2 border border-accent bg-accent px-5 py-3 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+              >
+                <Phone className="h-4 w-4" aria-hidden="true" />
+                Urgencias: {doctor.emergencyPhone}
+              </a>
+            )}
+          </div>
+        </div>
+      </section>
+
       {/* Servicios: selector interactivo con ficha técnica (duración/anestesia/recuperación). */}
-      <section aria-labelledby="services-heading" className="py-16">
+      <section aria-labelledby="services-heading" className="border-t border-border py-16">
         <div className="mx-auto max-w-6xl px-4">
           <div className="flex items-end justify-between gap-4">
             <h2 id="services-heading" className="font-heading text-2xl font-bold text-ink sm:text-3xl">
@@ -229,6 +324,13 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Opiniones reales de pacientes (Google Maps) */}
+      <TestimonialsSection
+        testimonials={doctor.testimonials}
+        googleRating={doctor.googleRating}
+        sameAs={doctor.sameAs}
+      />
 
       {/* Métodos de pago y seguros — sin precio real confirmado (AGENTS.md §4):
           nunca se inventa una cifra; la sección se reconstruye con los datos

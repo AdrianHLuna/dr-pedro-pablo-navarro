@@ -38,7 +38,6 @@ export const diseases: MedicalCondition[] = [
     ],
     treatments: [
       "Manejo inicial con reposo relativo y fisioterapia",
-      "Infiltración epidural para control del dolor",
       "Discectomía endoscópica cuando el manejo conservador no es suficiente",
       "Cirugía de columna mínimamente invasiva en casos seleccionados",
       "Cirugía endoscópica de columna para hernias de difícil acceso",
@@ -47,7 +46,7 @@ export const diseases: MedicalCondition[] = [
       {
         question: "¿Una hernia de disco siempre requiere cirugía?",
         answer:
-          "No. La mayoría de los casos mejora con fisioterapia, manejo del dolor e infiltraciones. La cirugía se reserva para dolor persistente que no responde a tratamiento conservador, debilidad progresiva o datos de urgencia neurológica.",
+          "No. La mayoría de los casos mejora con fisioterapia y manejo conservador del dolor. La cirugía se reserva para dolor persistente que no responde a tratamiento conservador, debilidad progresiva o datos de urgencia neurológica.",
       },
       {
         question: "¿Cuánto tiempo toma la recuperación de una discectomía endoscópica?",
@@ -60,7 +59,7 @@ export const diseases: MedicalCondition[] = [
           "Se reduce el riesgo fortaleciendo la musculatura del tronco, usando técnica correcta al levantar peso, manteniendo un peso saludable y evitando el sedentarismo prolongado, aunque no existe una prevención absoluta.",
       },
     ],
-    relatedServices: ["sv-discectomia-endoscopica-lumbar", "sv-cirugia-columna-minima-invasiva", "sv-cirugia-endoscopica-columna", "sv-infiltracion-epidural"],
+    relatedServices: ["sv-discectomia-endoscopica-lumbar", "sv-cirugia-columna-minima-invasiva", "sv-cirugia-endoscopica-columna"],
     relatedSymptoms: ["sy-dolor-lumbar", "sy-dolor-cuello", "sy-hormigueo-extremidades", "sy-adormecimiento-extremidades", "sy-dolor-irradiado-pierna"],
     lastReviewed: "2026-12-15",
     image: "/images/diseases/hernia-disco.jpg",
@@ -104,7 +103,7 @@ export const diseases: MedicalCondition[] = [
     ],
     treatments: [
       "Programa de fisioterapia y fortalecimiento del core",
-      "Infiltración epidural en casos de dolor refractario",
+      "Manejo conservador del dolor y rehabilitación postural",
       "Cirugía de columna mínimamente invasiva solo si se identifica una causa estructural corregible",
     ],
     faqs: [
@@ -124,7 +123,7 @@ export const diseases: MedicalCondition[] = [
           "Ayuda: el fortalecimiento gradual del core y la espalda baja, guiado por fisioterapia, es parte central del tratamiento; lo que se evita es el reposo prolongado y los esfuerzos bruscos sin preparación previa.",
       },
     ],
-    relatedServices: ["sv-infiltracion-epidural", "sv-cirugia-columna-minima-invasiva"],
+    relatedServices: ["sv-cirugia-columna-minima-invasiva"],
     relatedSymptoms: ["sy-dolor-lumbar", "sy-rigidez-articular"],
     lastReviewed: "2026-12-15",
     image: "/images/diseases/lumbalgia.jpg",
@@ -482,7 +481,6 @@ export const diseases: MedicalCondition[] = [
     ],
     treatments: [
       "Fisioterapia y manejo postural inicial",
-      "Infiltración epidural para control del dolor",
       "Artrodesis vertebral o cirugía de columna mínimamente invasiva para descomprimir los nervios",
     ],
     faqs: [
@@ -494,7 +492,7 @@ export const diseases: MedicalCondition[] = [
       {
         question: "¿La estenosis del canal lumbar siempre requiere cirugía?",
         answer:
-          "No en todos los casos. Si los síntomas son leves y no limitan la marcha de forma importante, se maneja con fisioterapia e infiltraciones; la cirugía se reserva para casos con limitación funcional significativa.",
+          "No en todos los casos. Si los síntomas son leves y no limitan la marcha de forma importante, se maneja con fisioterapia y control conservador del dolor; la cirugía se reserva para casos con limitación funcional significativa.",
       },
       {
         question: "¿La estenosis del canal lumbar es lo mismo que una hernia de disco?",
@@ -502,7 +500,7 @@ export const diseases: MedicalCondition[] = [
           "No. La estenosis es un estrechamiento generalizado del canal por cambios degenerativos, mientras que la hernia de disco es la protrusión focal de un disco específico; ambas pueden coexistir en el mismo paciente.",
       },
     ],
-    relatedServices: ["sv-artrodesis-vertebral", "sv-cirugia-columna-minima-invasiva", "sv-infiltracion-epidural"],
+    relatedServices: ["sv-artrodesis-vertebral", "sv-cirugia-columna-minima-invasiva"],
     relatedSymptoms: ["sy-dolor-lumbar", "sy-adormecimiento-extremidades", "sy-debilidad-piernas", "sy-dificultad-caminar-escaleras"],
     lastReviewed: "2026-12-15",
     image: "/images/diseases/estenosis-canal-lumbar.jpg",
@@ -668,7 +666,6 @@ export const diseases: MedicalCondition[] = [
     ],
     treatments: [
       "Fisioterapia y manejo analgésico inicial",
-      "Infiltración epidural dirigida a la raíz nerviosa afectada",
       "Discectomía endoscópica lumbar cuando la causa es una hernia de disco que no responde a tratamiento conservador",
     ],
     faqs: [
@@ -688,7 +685,7 @@ export const diseases: MedicalCondition[] = [
           "Depende de la causa: en la mayoría de los casos caminar distancias tolerables no daña el nervio y puede ayudar a la circulación, aunque si el dolor se intensifica claramente al caminar conviene ajustar la actividad y consultar al especialista.",
       },
     ],
-    relatedServices: ["sv-discectomia-endoscopica-lumbar", "sv-infiltracion-epidural"],
+    relatedServices: ["sv-discectomia-endoscopica-lumbar"],
     relatedSymptoms: ["sy-dolor-irradiado-pierna", "sy-hormigueo-extremidades", "sy-adormecimiento-extremidades"],
     lastReviewed: "2026-12-15",
     image: "/images/diseases/ciatica.jpg",

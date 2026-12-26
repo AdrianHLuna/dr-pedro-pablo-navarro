@@ -266,17 +266,7 @@ Suffixes: high-fidelity clinical photography, 8k, photorealistic textures, soft 
 Negative Prompt: hologram, neon, text, watermark, blood.
 ```
 
-### 11. Infiltración Epidural de Columna (`public/images/services/infiltracion-epidural.jpg`)
-```text
-Contexto clínico: Infiltración Epidural de Columna.
-Fotografía clínica editorial de un equipo de fluoroscopia en sala de procedimientos luminosa, con jeringa e instrumental de infiltración ordenado cerca, sin paciente presente, estilo catálogo médico premium.
-Color Palette: Azul cielo (#0098FD) acento, equipo realista, blanco clínico.
-Composition: Equipo centrado, espacio negativo generoso.
-Suffixes: high-fidelity clinical photography, 8k, photorealistic textures, soft editorial grade --ar 16:10 --v 6.0
-Negative Prompt: hologram, neon, text, watermark, blood.
-```
-
-### 12. Reparación Artroscópica de Manguito Rotador (`public/images/services/reparacion-manguito-rotador.jpg`)
+### 11. Reparación Artroscópica de Manguito Rotador (`public/images/services/reparacion-manguito-rotador.jpg`)
 ```text
 Contexto clínico: Reparación Artroscópica de Manguito Rotador.
 Fotografía clínica editorial de manos enguantadas de un cirujano operando instrumental artroscópico de hombro en quirófano moderno, monitor desenfocado al fondo mostrando una vista esquemática.
@@ -286,7 +276,7 @@ Suffixes: high-fidelity clinical photography, 8k, photorealistic textures, soft 
 Negative Prompt: hologram, neon, text, watermark, blood, real identifiable patient.
 ```
 
-### 13. Liberación del Túnel Carpiano (`public/images/services/liberacion-tunel-carpiano.jpg`)
+### 12. Liberación del Túnel Carpiano (`public/images/services/liberacion-tunel-carpiano.jpg`)
 ```text
 Contexto clínico: Liberación del Túnel Carpiano.
 Fotografía clínica editorial de instrumental quirúrgico menor para cirugía de mano (bisturí, separador) ordenado sobre charola estéril, estilo catálogo médico limpio.

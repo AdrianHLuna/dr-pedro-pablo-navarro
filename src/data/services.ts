@@ -460,50 +460,6 @@ export const services: MedicalService[] = [
     },
   },
   {
-    id: "sv-infiltracion-epidural",
-    slug: "infiltracion-epidural",
-    name: "Infiltración Epidural de Columna",
-    description:
-      "Procedimiento guiado por imagen que aplica medicamento antiinflamatorio directamente en el espacio epidural, para aliviar el dolor por compresión de un nervio espinal.",
-    longDescription:
-      "La infiltración epidural se realiza con guía fluoroscópica para dirigir con precisión la aguja hasta el espacio epidural, cerca de la raíz nerviosa comprimida por una hernia de disco, estenosis del canal lumbar u otra causa de dolor radicular. Es una herramienta tanto diagnóstica como terapéutica dentro del manejo escalonado del dolor de columna, antes de considerar un procedimiento quirúrgico.",
-    type: "ambulatorio",
-    anesthesiaType: "Anestesia local en el sitio de punción",
-    duration: "15 a 30 minutos",
-    recoveryTime: "Mismo día, actividades normales al día siguiente",
-    isPainful: false,
-    benefits: [
-      "Procedimiento ambulatorio de corta duración",
-      "Alivio del dolor radicular sin cirugía",
-      "Guiado por imagen para máxima precisión",
-    ],
-    postOpRecommendations: [
-      "Reposo relativo el día del procedimiento",
-      "Evitar conducir el resto del día si se usó sedación",
-      "Reportar cualquier síntoma neurológico nuevo de inmediato",
-    ],
-    faqs: [
-      {
-        question: "¿Cuántas infiltraciones puedo recibir?",
-        answer:
-          "El número se individualiza según la respuesta de cada paciente, pero por lo general se espacian varias semanas entre aplicaciones y se limita el número total al año para evitar efectos no deseados.",
-      },
-      {
-        question: "¿La infiltración epidural duele?",
-        answer:
-          "El sitio de punción se adormece con anestesia local antes de avanzar la aguja guiada por imagen, por lo que la mayoría de los pacientes refiere solo presión, no dolor intenso, durante el procedimiento.",
-      },
-    ],
-    relatedConditions: ["d-hernia-disco", "d-lumbalgia", "d-estenosis-canal-lumbar", "d-ciatica"],
-    lastReviewed: "2026-12-15",
-    image: "/images/services/infiltracion-epidural.jpg",
-    seo: {
-      title: "Infiltración Epidural de Columna",
-      description: "Infiltración epidural guiada por imagen para dolor de columna, con el Dr. Pedro Pablo Navarro, cirujano de columna en Tuxtla Gutiérrez.",
-      keywords: ["infiltración epidural", "bloqueo de columna", "tratamiento de dolor lumbar"],
-    },
-  },
-  {
     id: "sv-reparacion-manguito-rotador",
     slug: "reparacion-manguito-rotador",
     name: "Reparación Artroscópica de Manguito Rotador",
